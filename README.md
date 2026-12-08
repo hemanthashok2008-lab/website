@@ -262,6 +262,8 @@ Publish the website in the given URL.
 <img width="1912" height="1072" alt="Screenshot 2026-12-08 133011" src="https://github.com/user-attachments/assets/37e3b316-379a-4044-9197-1343b2ac6818" />
 <img width="1917" height="1078" alt="Screenshot 2026-12-08 133041" src="https://github.com/user-attachments/assets/52758652-443e-476b-8e5a-9b29e1fc7f24" />
 <img width="1917" height="1078" alt="Screenshot 2026-12-08 133052" src="https://github.com/user-attachments/assets/d77f110d-76bf-4d37-ab2b-560670a590bc" />
+<img width="1917" height="1077" alt="Screenshot 2026-12-08 133107" src="https://github.com/user-attachments/assets/b74ebbeb-eea4-4735-9de4-ee6c1a562610" />
+
 
 
 
